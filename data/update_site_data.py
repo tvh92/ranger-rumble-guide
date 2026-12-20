@@ -43,7 +43,7 @@ GADGET_STAT_OVERRIDES = {
     "Cryo Slider": {"Discs Per Use": 2},
 }
 WEAPON_STAT_OVERRIDES = {
-    "Buzzblades": {"Ricochet": 3},
+    "Buzzblades": {"Ricochet": 3, "Max Ricochet": 6, "Ricochet Bonus": "+1", "Ricochet Radius": 8, "Ricochet Interval": 0.71},
 }
 MOD_COLUMN_OVERRIDES = {
     "Impact Chamber": ["Normal", "Enhanced"],

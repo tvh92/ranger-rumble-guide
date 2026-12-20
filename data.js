@@ -2536,7 +2536,11 @@ window.RUMBLE_DATA = {
         "Range",
         "MaxAmmo",
         "ReloadTime",
-        "Ricochet"
+        "Ricochet",
+        "Max Ricochet",
+        "Ricochet Bonus",
+        "Ricochet Radius",
+        "Ricochet Interval"
       ],
       "levels": [
         {
@@ -2547,7 +2551,11 @@ window.RUMBLE_DATA = {
           "Range": 30,
           "MaxAmmo": 20,
           "ReloadTime": 2,
-          "Ricochet": 3
+          "Ricochet": 3,
+          "Max Ricochet": 6,
+          "Ricochet Bonus": "+1",
+          "Ricochet Radius": 8,
+          "Ricochet Interval": 0.71
         },
         {
           "Level": 2,
@@ -2557,7 +2565,11 @@ window.RUMBLE_DATA = {
           "Range": 30,
           "MaxAmmo": 20,
           "ReloadTime": 2,
-          "Ricochet": 3
+          "Ricochet": 3,
+          "Max Ricochet": 6,
+          "Ricochet Bonus": "+1",
+          "Ricochet Radius": 8,
+          "Ricochet Interval": 0.71
         },
         {
           "Level": 3,
@@ -2567,7 +2579,11 @@ window.RUMBLE_DATA = {
           "Range": 30,
           "MaxAmmo": 20,
           "ReloadTime": 2,
-          "Ricochet": 3
+          "Ricochet": 3,
+          "Max Ricochet": 6,
+          "Ricochet Bonus": "+1",
+          "Ricochet Radius": 8,
+          "Ricochet Interval": 0.71
         },
         {
           "Level": 4,
@@ -2577,7 +2593,11 @@ window.RUMBLE_DATA = {
           "Range": 30,
           "MaxAmmo": 20,
           "ReloadTime": 2,
-          "Ricochet": 3
+          "Ricochet": 3,
+          "Max Ricochet": 6,
+          "Ricochet Bonus": "+1",
+          "Ricochet Radius": 8,
+          "Ricochet Interval": 0.71
         },
         {
           "Level": 5,
@@ -2587,7 +2607,11 @@ window.RUMBLE_DATA = {
           "Range": 30,
           "MaxAmmo": 20,
           "ReloadTime": 2,
-          "Ricochet": 3
+          "Ricochet": 3,
+          "Max Ricochet": 6,
+          "Ricochet Bonus": "+1",
+          "Ricochet Radius": 8,
+          "Ricochet Interval": 0.71
         },
         {
           "Level": 6,
@@ -2597,7 +2621,11 @@ window.RUMBLE_DATA = {
           "Range": 30,
           "MaxAmmo": 20,
           "ReloadTime": 2,
-          "Ricochet": 3
+          "Ricochet": 3,
+          "Max Ricochet": 6,
+          "Ricochet Bonus": "+1",
+          "Ricochet Radius": 8,
+          "Ricochet Interval": 0.71
         },
         {
           "Level": 7,
@@ -2607,7 +2635,11 @@ window.RUMBLE_DATA = {
           "Range": 30,
           "MaxAmmo": 20,
           "ReloadTime": 2,
-          "Ricochet": 3
+          "Ricochet": 3,
+          "Max Ricochet": 6,
+          "Ricochet Bonus": "+1",
+          "Ricochet Radius": 8,
+          "Ricochet Interval": 0.71
         },
         {
           "Level": 8,
@@ -2617,7 +2649,11 @@ window.RUMBLE_DATA = {
           "Range": 30,
           "MaxAmmo": 20,
           "ReloadTime": 2,
-          "Ricochet": 3
+          "Ricochet": 3,
+          "Max Ricochet": 6,
+          "Ricochet Bonus": "+1",
+          "Ricochet Radius": 8,
+          "Ricochet Interval": 0.71
         },
         {
           "Level": 9,
@@ -2627,7 +2663,11 @@ window.RUMBLE_DATA = {
           "Range": 30,
           "MaxAmmo": 20,
           "ReloadTime": 2,
-          "Ricochet": 3
+          "Ricochet": 3,
+          "Max Ricochet": 6,
+          "Ricochet Bonus": "+1",
+          "Ricochet Radius": 8,
+          "Ricochet Interval": 0.71
         },
         {
           "Level": 10,
@@ -2637,7 +2677,11 @@ window.RUMBLE_DATA = {
           "Range": 30,
           "MaxAmmo": 20,
           "ReloadTime": 2,
-          "Ricochet": 3
+          "Ricochet": 3,
+          "Max Ricochet": 6,
+          "Ricochet Bonus": "+1",
+          "Ricochet Radius": 8,
+          "Ricochet Interval": 0.71
         }
       ]
     },

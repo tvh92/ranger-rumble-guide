@@ -100,14 +100,15 @@ function displayStatLabel(column,mode,itemName='',displayName='') {
   if(item==='electricgrenade'&&/ElectricZone Duration/i.test(column))return'Duration';
   if(item==='littlespin'){if(column==='AoeA Damage')return'First hit damage';if(column==='AoeB Damage')return'Second hit damage';}
   if((item==='buzzblades'||item==='bombardier')&&column==='Damage')return'Damage per hit';
+  if(item==='buzzblades'){const ricochet={'Ricochet':'Hits per disc','Max Ricochet':'Max hits per disc','Ricochet Bonus':'Hits per new enemy','Ricochet Radius':'Bounce radius','Ricochet Interval':'Hit interval'}[column];if(ricochet)return ricochet;}
   if(mode==='ultimate'&&display==='ryno'&&column==='Ult Damage')return'Missile damage';
   if(mode==='ultimate'&&display==='ryno'&&column==='Projectile Time')return'Fire rate';
   if(mode==='ultimate'&&/^Ult\s+/i.test(column))return statLabel(column.replace(/^Ult\s+/i,''),'normal');
   return column==='Agent Explosion Damage'?'Damage':statLabel(column,mode);
 }
 function statHeader(label,heroName) { return label==='Overhealth'&&heroName==='Lump'?'Over-<br>health':safe(label); }
-function statValue(column,value,itemName='') { const formatted=Number.isInteger(value)?value.toLocaleString():safe(value); if(norm(itemName)==='ratchetburstpistol'&&column==='Damage')return`${formatted} × 2`; return /Lifetime|Duration|Reload\s*Time|Cooldown/i.test(column)?`${formatted}s`:formatted; }
-function statIcon(label) { const text=label.toLowerCase(); let file='',ext='png'; if(/ricochet/.test(text)){file='ricochet';ext='svg'}else if(/missiles|(?:drones|discs) per use/.test(text)){file='payload';ext='svg'}else if(/lifetime|duration/.test(text)){file='duration';ext='svg'}else if(/max ammo|\bammo\b/.test(text))file='ammo';else if(/\brange\b/.test(text)){file='range';ext='svg'}else if(/fire rate/.test(text))file='fire-rate';else if(/\bhp\b|health/.test(text))file='health';else if(/damage/.test(text))file='damage';else if(/reload|cooldown/.test(text))file='cooldown';else if(/speed/.test(text))file='speed'; return file?`<img class="stat-ui-icon" src="${assetUrl(`UI%20icons/ico_stats_${file}.${ext}`)}" alt="">`:''; }
+function statValue(column,value,itemName='') { const formatted=Number.isInteger(value)?value.toLocaleString():safe(value); if(norm(itemName)==='ratchetburstpistol'&&column==='Damage')return`${formatted} × 2`; return /Lifetime|Duration|Interval|Reload\s*Time|Cooldown/i.test(column)?`${formatted}s`:formatted; }
+function statIcon(label) { const text=label.toLowerCase(); let file='',ext='png'; if(/ricochet|hits per|bounce/.test(text)){file='ricochet';ext='svg'}else if(/missiles|(?:drones|discs) per use/.test(text)){file='payload';ext='svg'}else if(/lifetime|duration|interval/.test(text)){file='duration';ext='svg'}else if(/max ammo|\bammo\b/.test(text))file='ammo';else if(/\brange\b/.test(text)){file='range';ext='svg'}else if(/fire rate/.test(text))file='fire-rate';else if(/\bhp\b|health/.test(text))file='health';else if(/damage/.test(text))file='damage';else if(/reload|cooldown/.test(text))file='cooldown';else if(/speed/.test(text))file='speed'; return file?`<img class="stat-ui-icon" src="${assetUrl(`UI%20icons/ico_stats_${file}.${ext}`)}" alt="">`:''; }
 function statCandidates(item,mode='normal') {
   if(!item?.levels?.length || item.name==='Amoeboid Launcher') return [];
   const all=[...new Set(item.levels.flatMap(level=>Object.keys(level)))].filter(column=>column!=='Level'&&!/Power/i.test(column)&&!/Mod\s*Damage/i.test(column));

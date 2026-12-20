@@ -568,7 +568,7 @@ window.RANGER_MODS = {
       "name": "Ricochet Blades",
       "icon": "UI_Enhancements_Rebounds.png",
       "menu": "The number of rebounds from the blades increases.",
-      "effect": "Blades can hit up to 7 times instead of 6; ricochet radius 8."
+      "effect": "Each disc starts with 4 hits instead of 3, and can reach up to 7 hits instead of 6 by bouncing to new enemies within 8 m."
     },
     {
       "name": "Improved Health",

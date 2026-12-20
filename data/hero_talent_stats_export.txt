@@ -299,7 +299,7 @@ EFFECT: Dash cooldown reduced by 50%.
 
 TALENT: Ricochet Blades
 MENU: The number of rebounds from the blades increases.
-EFFECT: Blades can hit up to 7 times instead of 6; ricochet radius 8.
+EFFECT: Each disc starts with 4 hits instead of 3, and can reach up to 7 hits instead of 6 by bouncing to new enemies within 8 m.
 
 TALENT: Improved Health
 MENU: Grants more health to the hero.

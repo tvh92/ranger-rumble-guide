@@ -257,3 +257,7 @@ html[data-theme='light'] .talent-detail-icon img { background: #123f4a; filter: 
   .talent-node-icon img { width: 35px; height: 35px; }
   .talent-detail { padding: 20px 16px; }
 }
+
+.fixed-stat.ricochet-stat dd { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.ricochet-stat dd span:nth-child(3) { border-left: 0; }
+.ricochet-stat dd span:nth-child(n+3) { border-top: 1px solid var(--line); }
